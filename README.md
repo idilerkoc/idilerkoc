@@ -1,6 +1,6 @@
 # Hi, I'm Idil!
 
-**Graduate Software Engineer** · [MSc Computing, Imperial College London, 2026] · 📍 [London, UK]
+**Graduate Software Engineer** · MSc Computing, Imperial College London, 2026 · 📍 London, UK
 
 🔎 **Currently:** open to graduate software engineering roles in London.
 
@@ -8,11 +8,11 @@
 
 ## Tech I use
 
-**Languages:** C++ · Python · JavaScript · HTML/CSS
-**Frameworks & libraries:** React · Flask · PyTorch · scikit-learn · pandas · NumPy
-**Tools & platforms:** Git · Docker · PostgreSQL · CI/CD · Linux · Bash · CUDA
-**Practices:** REST API design · object-oriented design · unit testing · code review · Scrum
-**AI-assisted development:** Claude Code for code generation, code review and learning
+- **Languages:** C++ · Python · JavaScript · HTML/CSS
+- **Frameworks & libraries:** React · Flask · PyTorch · scikit-learn · pandas · NumPy
+- **Tools & platforms:** Git · Docker · PostgreSQL · CI/CD · Linux · Bash · CUDA
+- **Practices:** REST API design · object-oriented design · unit testing · code review · Scrum
+- **AI-assisted development:** Claude Code for code generation, code review and learning
 
 ---
 
@@ -48,8 +48,5 @@ Finds images that don't belong in a chest X-ray dataset, such as the wrong body 
 
 ## Get in touch
 
-- LinkedIn: [linkedin.com/in/idilerkoc](https://linkedin.com/in/idilerkoc)
+- LinkedIn: [https://www.linkedin.com/in/idil-erkoc/](https://www.linkedin.com/in/idil-erkoc/)
 
-<!-- OPTIONAL: a fun fact. Keep it to one line.
-⚡ Fun fact: [I once built a bot that waters my plants when the soil gets dry.]
--->
