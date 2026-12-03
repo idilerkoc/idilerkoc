@@ -1,4 +1,4 @@
-# Hi, I'm Idil!
+# Hi, I'm Idil! 🌟
 
 **Graduate Software Engineer** · MSc Computing, Imperial College London, 2026 · 📍 London, UK
 
